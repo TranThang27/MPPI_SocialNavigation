@@ -1,0 +1,27 @@
+/build/
+/install/
+/log/
+/.deps/
+/.runtime/
+__pycache__/
+*.pyc
+.pytest_cache/
+/docs/
+
+# Experiment results and analysis outputs (generated, not source)
+/results/
+*.csv
+*.bag
+*.db3
+*.mcap
+rosbag2_*/
+
+# Baselines and experiment tooling: kept locally for the paper, not part of the method
+/src/common/social_nav_baselines/
+/src/common/social_nav_profiling/
+/src/third_party/
+/scripts/sim/benchmark.py
+/scripts/sim/analyze.py
+/scripts/sim/social_metrics.py
+/src/real_robot/social_nav_real/launch/nav2_baseline.launch.py
+/scripts/real/run_baseline.bash
